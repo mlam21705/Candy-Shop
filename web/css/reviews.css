@@ -1,0 +1,147 @@
+.review-card{
+    background:#fff;
+    border-radius:8px;
+    padding:16px 20px;
+    margin-bottom:12px;
+    box-shadow:0 2px 8px rgba(0,0,0,.06);
+    display:flex;
+    gap:16px;
+    align-items:flex-start;
+}
+
+.review-meta{
+    min-width:160px;
+}
+
+.review-meta strong{
+    font-size:13px;
+    display:block;
+    margin-bottom:2px;
+}
+
+.review-meta small{
+    font-size:11px;
+    color:#999;
+}
+
+.stars{
+    color:#f4a620;
+    font-size:14px;
+    margin:4px 0;
+}
+
+.review-product{
+    font-size:12px;
+    color:#666;
+    background:#f5f5f5;
+    padding:2px 8px;
+    border-radius:4px;
+    display:inline-block;
+    margin-top:4px;
+}
+
+.review-body{
+    flex:1;
+}
+
+.review-comment{
+    font-size:13px;
+    color:#333;
+    margin-bottom:8px;
+    line-height:1.5;
+}
+
+.reply-box{
+    background:#f8f9fa;
+    border-left:3px solid #1a1a2e;
+    padding:8px 12px;
+    border-radius:0 4px 4px 0;
+    margin-bottom:8px;
+    font-size:12px;
+    color:#555;
+}
+
+.reply-time{
+    font-size:11px;
+    color:#999;
+    display:block;
+    margin-top:2px;
+}
+
+.reply-form textarea{
+    width:100%;
+    padding:8px 10px;
+    border:1px solid #ddd;
+    border-radius:4px;
+    font-size:12px;
+    resize:vertical;
+    min-height:60px;
+}
+
+.reply-form textarea:focus{
+    border-color:#1a1a2e;
+    outline:none;
+}
+
+.actions{
+    display:flex;
+    gap:8px;
+    flex-wrap:wrap;
+    margin-top:8px;
+}
+
+.btn{
+    padding:5px 12px;
+    border:none;
+    border-radius:4px;
+    cursor:pointer;
+    font-size:12px;
+    font-weight:600;
+}
+
+.btn-reply{
+    background:#1a1a2e;
+    color:#fff;
+}
+
+.btn-reply:hover{
+    background:#e94560;
+}
+
+.btn-clear{
+    background:#e3f2fd;
+    color:#1565c0;
+}
+
+.btn-del{
+    background:#ffebee;
+    color:#c62828;
+}
+
+.btn-del:hover{
+    background:#c62828;
+    color:#fff;
+}
+
+.pagination{
+    display:flex;
+    gap:6px;
+    margin-top:16px;
+}
+
+.page-btn{
+    padding:6px 12px;
+    border:1px solid #ddd;
+    background:#fff;
+    border-radius:4px;
+    cursor:pointer;
+    font-size:13px;
+    text-decoration:none;
+    color:#333;
+}
+
+.page-btn.active{
+    background:#1a1a2e;
+    color:#fff;
+    border-color:#1a1a2e;
+}

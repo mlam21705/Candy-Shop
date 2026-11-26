@@ -1,0 +1,95 @@
+/* ============================================================
+   ADMIN PANEL - BÁNH KẸO
+   Tất cả style tùy chỉnh dùng chung cho toàn bộ trang admin
+   ============================================================ */
+
+/* ── Base ─────────────────────────────────────────────────── */
+body {
+    background: #f4f6f9;
+    font-family: Arial, sans-serif;
+}
+
+/* ── admin.jsp: Cards ──────────────────────────────────────── */
+.card {
+    transition: all 0.3s;
+    border: none;
+    height: 100%;
+}
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15) !important;
+}
+
+/* ── admin.jsp: Title colors ───────────────────────────────── */
+.dashboard-title  { color: #0d6efd !important; }
+.products-title   { color: #198754 !important; }
+.categories-title { color: #0dcaf0 !important; }
+.inventory-title  { color: #ffc107 !important; }
+.orders-title     { color: #dc3545 !important; }
+.users-title      { color: #6f42c1 !important; }
+.vouchers-title   { color: #fd7e14 !important; }
+.reviews-title    { color: #e83e8c !important; }
+.shipment-title   { color: #20c997 !important; }
+.staff-title      { color: #6610f2 !important; }
+
+/* ── admin.jsp: Button colors ──────────────────────────────── */
+.btn-dashboard  { background: #0d6efd; color: white; }
+.btn-products   { background: #198754; color: white; }
+.btn-categories { background: #0dcaf0; color: black; }
+.btn-inventory  { background: #ffc107; color: black; }
+.btn-orders     { background: #dc3545; color: white; }
+.btn-users      { background: #6f42c1; color: white; }
+.btn-vouchers   { background: #fd7e14; color: white; }
+.btn-reviews    { background: #e83e8c; color: white; }
+.btn-shipment   { background: #20c997; color: white; }
+.btn-staff      { background: #6610f2; color: white; }
+
+/* ── dashboard.jsp ─────────────────────────────────────────── */
+.stat-card {
+    border-radius: 12px;
+    border: none;
+}
+.chart-container {
+    position: relative;
+    height: 320px;
+}
+
+/* ── order.jsp: Order status badges ───────────────────────── */
+.status-Processing { background: #ffc107; color: #000; }
+.status-Shipped    { background: #0dcaf0; color: #000; }
+.status-Completed  { background: #198754; color: #fff; }
+.status-Cancelled  { background: #6c757d; color: #fff; }
+.status-Bomb       { background: #dc3545; color: #fff; }
+.status-Pending    { background: #fd7e14; color: #fff; }
+.status-Approved   { background: #0d6efd; color: #fff; }
+
+/* ── staff-orders.jsp: Staff order badge colors ────────────── */
+.badge-Processing { background: #ffc107; color: #000; }
+.badge-Approved   { background: #0d6efd; color: #fff; }
+.badge-Shipped    { background: #0dcaf0; color: #000; }
+.badge-Delivered  { background: #6f42c1; color: #fff; }
+.badge-Completed  { background: #198754; color: #fff; }
+.badge-Cancelled  { background: #6c757d; color: #fff; }
+.badge-Pending    { background: #fd7e14; color: #fff; }
+.badge-Bomb       { background: #dc3545; color: #fff; }
+
+/* ── shipment.jsp: Shipment status badge colors ────────────── */
+.badge-Preparing { background: #ffc107; color: #000; }
+.badge-Shipping  { background: #0d6efd; color: #fff; }
+/* badge-Delivered và badge-Completed đã được khai báo ở trên */
+.badge-Failed    { background: #dc3545; color: #fff; }
+
+/* ── users.jsp: Role badge colors ──────────────────────────── */
+.badge-role-1 { background: #dc3545; color: #fff; }
+.badge-role-2 { background: #0d6efd; color: #fff; }
+.badge-role-3 { background: #fd7e14; color: #fff; }
+
+/* ── reviews.jsp ───────────────────────────────────────────── */
+.star-gold { color: #ffc107; }
+.reply-box {
+    background: #e8f4fd;
+    border-left: 4px solid #0d6efd;
+    padding: 8px 12px;
+    border-radius: 4px;
+    font-size: .9rem;
+}

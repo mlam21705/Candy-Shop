@@ -1,0 +1,87 @@
+.toolbar{
+    display:flex;
+    justify-content:flex-end;
+    margin-bottom:14px;
+}
+
+.btn-add{
+    padding:9px 18px;
+    background:#e94560;
+    color:#fff;
+    text-decoration:none;
+    border-radius:4px;
+    font-size:13px;
+    font-weight:600;
+}
+
+.btn-add:hover{
+    opacity:.92;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    font-size:13px;
+    background:#fff;
+    border-radius:8px;
+    overflow:hidden;
+    box-shadow:0 2px 8px rgba(0,0,0,.06);
+}
+
+th{
+    background:#f8f9fa;
+    padding:10px 14px;
+    text-align:left;
+    font-weight:600;
+    color:#555;
+    border-bottom:2px solid #e0e0e0;
+}
+
+td{
+    padding:10px 14px;
+    border-bottom:1px solid #f0f0f0;
+    vertical-align:middle;
+}
+
+.action-wrap{
+    display:flex;
+    gap:8px;
+    flex-wrap:wrap;
+}
+
+.btn{
+    padding:6px 12px;
+    border:none;
+    border-radius:4px;
+    cursor:pointer;
+    font-size:12px;
+    font-weight:600;
+    text-decoration:none;
+    display:inline-block;
+}
+
+.btn-edit{
+    background:#e3f2fd;
+    color:#1565c0;
+}
+
+.btn-edit:hover{
+    background:#1565c0;
+    color:#fff;
+}
+
+.btn-del{
+    background:#ffebee;
+    color:#c62828;
+}
+
+.btn-del:hover{
+    background:#c62828;
+    color:#fff;
+}
+
+.empty-row{
+    text-align:center;
+    padding:32px;
+    color:#999;
+}
